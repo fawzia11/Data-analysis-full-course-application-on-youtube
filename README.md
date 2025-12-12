@@ -59,5 +59,6 @@ If you'd like to connect, collaborate, or have questions:
 Email: fawzia.eldesoky@gmail.com
 
 LinkedIn: www.linkedin.com/in/fawzia-eldesoky-a09620252
-![Uploading image.png…]()
+
+<img width="1387" height="706" alt="image" src="https://github.com/user-attachments/assets/b7d8e8d1-facf-4334-b916-402b9bedde38" />
 
